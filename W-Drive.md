@@ -27,7 +27,12 @@ Password: g..
 ## Linux Instructions
 ### To mount the drive while on/off campus:
 Mount a remote server. Here are the details:
+
 Server: roboclub.org
+
+
 Port: 22
+
 Username: roboclub
+
 Password: g..
