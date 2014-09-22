@@ -19,10 +19,13 @@ If you cannot find the Roboclub machine (probably the case), try to use the IP a
 Use the ssh file transfer client from cmu (or putty or whatever you favorite ssh client is).
 
 Server: roboclub.org
+
 Username: roboclub
+
 Password: g..
-linux Linux Instructions
-To mount the drive while on/off campus:
+
+## Linux Instructions
+### To mount the drive while on/off campus:
 Mount a remote server. Here are the details:
 Server: roboclub.org
 Port: 22
