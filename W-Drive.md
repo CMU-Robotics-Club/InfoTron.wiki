@@ -1,4 +1,3 @@
-W Drive
 The W drive is a shared drive for Roboclub Member's personal files. You can use this to share files with other members or other people on your project. 
 
 The drive is already linked on the club computers, both the Windows and Linux machines. If it asks you to login, here are the credentials:
@@ -6,8 +5,8 @@ roboclub / g..
 
 If you don't know what g.. stands for, ask a senior member or officer.
 
-windows Windows Instructions
-To mount the drive while on campus:
+## Windows Instructions
+### To mount the drive while on campus:
 My Computer -> Map Network Drive
 Server: \\roboclub.org\w
 
@@ -16,7 +15,7 @@ username/password: roboclub / g..
 
 If you cannot find the Roboclub machine (probably the case), try to use the IP address of roboclub.org. You can do this by pinging the server (ping roboclub.org) and using that in the server field (ie: \\128.2.98.31\w)
 
-To access the drive while off campus:
+### To access the drive while off campus:
 Use the ssh file transfer client from cmu (or putty or whatever you favorite ssh client is).
 
 Server: roboclub.org
