@@ -15,6 +15,11 @@ username/password: roboclub / g..
 
 If you cannot find the Roboclub machine (probably the case), try to use the IP address of roboclub.org. You can do this by pinging the server (ping roboclub.org) and using that in the server field (ie: \\128.2.98.31\w)
 
+You can also do this from the cmd.exe.
+```
+C:\Windows\system32>net use w: \\roboticsclub.org\w /user:roboclub g... /P:yes
+```
+
 ### To access the drive while off campus:
 Use the ssh file transfer client from cmu (or putty or whatever you favorite ssh client is).
 
