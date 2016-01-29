@@ -19,7 +19,7 @@ You can also do this from the cmd.exe.
 ```
 C:\Windows\system32>net use w: \\roboticsclub.org\w /user:roboclub g...
 ```
-To map the drive automatically for all uses on login, you can add an auto-run item to the Windows Registry. Add the above string to ```Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run```.
+To map the drive automatically for all uses on login, you can add an auto-run item to the Windows Registry. Add the above command as a string to ```Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run```.
 
 ### To access the drive while off campus:
 Use the ssh file transfer client from cmu (or putty or whatever you favorite ssh client is).
