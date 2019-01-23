@@ -6,6 +6,8 @@ Jameco - http://www.jameco.com/
 
 Mouser - FWR Pots, etc - http://www.mouser.com/
 
+Electronics Point - https://www.electronicspoint.com/
+
 ## Optoelectronics
 
 Lumex - http://www.lumex.com/
