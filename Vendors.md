@@ -8,6 +8,10 @@ Mouser - FWR Pots, etc - http://www.mouser.com/
 
 Electronics Point - https://www.electronicspoint.com/
 
+All About Circuits - https://www.allaboutcircuits.com/
+
+EE Power - https://eepower.com/
+
 ## Optoelectronics
 
 Lumex - http://www.lumex.com/
