@@ -1,7 +1,7 @@
 The Robotics Club has a ton of hardware components that all club members can use, borrow, or even keep (with permission from an officer)! This is an extensive list of what the club has available for everyone. This page will likely be later reformatted to accurately represent what we have and where you can find them. After all, even if you're in the clubroom, our sorting system is so disorganized that you'll spend several minutes finding what you need.
 
-## Small Components - Located on workbenches
-# Basic Electronic Components
+# Small Components - Located on workbenches
+## Basic Electronic Components
 - 22 Gauge Jumper Wires
 - Wire Spools (of various gauges)
 - Small and Large Breadboards
@@ -13,7 +13,7 @@ The Robotics Club has a ton of hardware components that all club members can use
 - Heatsinks
 - Batteries (chemical and chargeable)
 
-# Sensors and Actuators
+## Sensors and Actuators
 - LEDs and Diodes
 - Keypads
 - Screens
@@ -30,7 +30,7 @@ The Robotics Club has a ton of hardware components that all club members can use
 - Speakers
 - Serial LCDs
 
-# Advanced Boards and Microcontrollers
+## Advanced Boards and Microcontrollers
 - 3.3V and 5V Regulators
 - Arduinos and Arduino Nanos
 - Raspberry Pis and Raspberry Pi Picos
@@ -41,8 +41,8 @@ The Robotics Club has a ton of hardware components that all club members can use
 - RFID
 
 
-## Large Components - Located in bins in the back of the clubroom
-# Cables
+# Large Components - Located in bins in the back of the clubroom
+## Cables
 - Audio cables
 - USB A to USB A
 - USB A to USB B
@@ -52,8 +52,7 @@ The Robotics Club has a ton of hardware components that all club members can use
 - Ethernet Cables
 - USB Adapters and Power Bricks
 
-# Large Hardware
+## Large Hardware
 - LOTS of Motors
   - Large Motors, Hobby Motors, and Servomotors
   - Motor Parts (including wheels and propellers)
-  - 
